@@ -175,8 +175,8 @@ The response will be a JSON again. A sample is provided below:
 ```
 
 ### Getting a quiz
-`GET` request to `https://project-run.herokuapp.com/quizzes/:id` 
-### Sample request and response
+`GET` request to `https://project-run.herokuapp.com/quizzes/:id`. You can also get all the quizzes available by making a `GET` request to `https://project-run.herokuapp.com/quizzes/`.
+#### Sample request and response
 URL: `https://project-run.herokuapp.com/quizzes/6`.
 Response:
 ```
