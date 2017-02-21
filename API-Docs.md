@@ -32,7 +32,7 @@ The response will be a JSON again. A sample is provided below:
 
 `POST` request to `https://project-run.herokuapp.com/quizzes`.
 
-Sample JSON for the request (has all the types of questions that are currently implemented):
+#### Sample JSON for the request (has all the types of questions that are currently implemented):
 ```
 {
   "quiz": {
@@ -97,7 +97,7 @@ Sample JSON for the request (has all the types of questions that are currently i
 }
 ```
 
-Sample response for this request:
+#### Response:
 ```
 {
   "id": 6,
@@ -174,3 +174,159 @@ Sample response for this request:
 }
 ```
 
+### Getting a quiz
+`GET` request to `https://project-run.herokuapp.com/quizzes/:id` 
+### Sample request and response
+URL: `https://project-run.herokuapp.com/quizzes/6`.
+Response:
+```
+{
+  "id": 6,
+  "title": "My quiz",
+  "questions": [
+    {
+      "id": 10,
+      "question": "Question 1",
+      "type": "multiple_choice",
+      "answers": [
+        {
+          "id": 22,
+          "answer": "Answer 5"
+        },
+        {
+          "id": 21,
+          "answer": "Answer 4"
+        },
+        {
+          "id": 20,
+          "answer": "Answer 3"
+        },
+        {
+          "id": 19,
+          "answer": "Answer 2"
+        },
+        {
+          "id": 18,
+          "answer": "Answer 1"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "question": "Question 1",
+      "type": "single_choice",
+      "answers": [
+        {
+          "id": 24,
+          "answer": "Answer 2"
+        },
+        {
+          "id": 23,
+          "answer": "Answer 1"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "question": "Question 2",
+      "left": [
+        {
+          "id": "WoW0nS0",
+          "answer": "left 1"
+        },
+        {
+          "id": "yjriFaM",
+          "answer": "left 2"
+        }
+      ],
+      "right": [
+        {
+          "id": "QSpKSFs",
+          "answer": "right 1"
+        },
+        {
+          "id": "sU5ccVM",
+          "answer": "right 2"
+        }
+      ],
+      "type": "match"
+    }
+  ]
+}
+```
+
+### Checking the answers of a quiz
+
+`POST` request to `https://project-run.herokuapp.com/quiz/:id/check`
+
+```
+Sample JSON request
+{
+   "questions":[
+      // single_choice
+      {
+         "id": 11, // id of the question
+         "answer_id": 8
+      },
+      // match
+      {
+         "id": 12,
+         "pairs":[
+            {
+               "left_choice_id": sU5ccVM,
+               "right_choice_id": WoW0nS0
+            },
+            {
+               "left_choice_id": yjriFaM,
+               "right_choice_id": sU5ccVM
+            }
+         ]
+      },
+      // multiple_choice
+      {
+         "id":15,
+         "answer_ids":[
+            18,
+            19
+         ]
+      }
+   ]
+}
+```
+
+And a sample response:
+
+```
+[
+  {
+    "id": 144,
+    "correct": false,
+    "correct_answer": 143
+  },
+  {
+    "id": 145,
+    "correct": true,
+    "correct_answers": [
+      145
+    ]
+  },
+  {
+    "id": 146,
+    "correct": true,
+    "correct_pairs": [
+      {
+        "left_choice_id": "nxY42Io",
+        "right_choice_id": "pQgsn1k"
+      },
+      {
+        "left_choice_id": "QszYLpY",
+        "right_choice_id": "iCU32PE"
+      },
+      {
+        "left_choice_id": "cPxptoc",
+        "right_choice_id": "eLquggI"
+      }
+    ]
+  }
+]
+```
