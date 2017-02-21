@@ -5,7 +5,8 @@
 To create a new user you will have to create a new `POST` request to the following URL: `https://project-run.herokuapp.com/users`.
 The body of the request should contain the name, email and password.
 A sample JSON of the request is:
-```
+
+```json
 {
    "user":{
       "name":"John Doe",
@@ -16,7 +17,7 @@ A sample JSON of the request is:
 ```
 
 The response will be a JSON again. A sample is provided below:
-```
+```json
 {
   "id": 4,
   "name": "John Doe",
@@ -26,79 +27,35 @@ The response will be a JSON again. A sample is provided below:
   "updated_at": "2017-02-21T20:06:44.583Z"
 }
 ```
+## Authentication
+We use JWT for authentication
+### Getting a token
+`POST` request to `https://project-run.herokuapp.com/user_token`.
+
+The response will be a JSON again. A sample is provided below:
+```json
+{
+  "jwt": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE0ODc3OTcwMDksInN1YiI6MX0.yNXQ5uS2-vx1jIgYD60uNPkZk-qkAndZlBRTocvoAPM"
+}
+```
+
+### Using authentication
+You need to send the JWT token as an `Authentication` header as following `Bearer jwt_token`.
+Example for the JWT from the last response `Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE0ODc3OTcwMDksInN1YiI6MX0.yNXQ5uS2-vx1jIgYD60uNPkZk-qkAndZlBRTocvoAPM` (more details here https://jwt.io/introduction/)
+
+
+Example authentication route:
+`GET` request to `https://project-run.herokuapp.com/test`
+Will return `401` status if `Unauthorised`, otherwise 200 with a success status
+
 
 ## Quiz
 ### Creating a quiz
 
 `POST` request to `https://project-run.herokuapp.com/quizzes`.
 
-#### Sample JSON for the request (has all the types of questions that are currently implemented):
-```
-{
-  "quiz": {
-    "title": "My quiz",
-    "questions_attributes": [
-      {
-        "question": "Question 1",
-        "type": "multiple_choice",
-        "answers_attributes": [
-              {
-                "answer": "Answer 1",
-                "is_correct": false
-              },
-              {
-                "answer": "Answer 2",
-                "is_correct": true
-              },
-              {
-                "answer": "Answer 3",
-                "is_correct": true
-              },
-              {
-                "answer": "Answer 4",
-                "is_correct": false
-              },
-              {
-                "answer": "Answer 5",
-                "is_correct": false
-              }
-            ]
-      },
-      {
-            "question": "Question 1",
-            "type": "single_choice",
-            "answers_attributes": [
-              {
-                "answer": "Answer 1",
-                "is_correct": false
-              },
-              {
-                "answer": "Answer 2",
-                "is_correct": true
-              }
-            ]
-        },
-        {
-            "question": "Question 2",
-            "type": "match",
-            "pairs_attributes": [
-              {
-                "left_choice": "left 1",
-                "right_choice": "right 1"
-              },
-              {
-                "left_choice": "left 2",
-                "right_choice": "right 2"
-              }
-            ]
-        }
-    ]
-  }
-}
-```
-
 #### Response:
-```
+```json
 {
   "id": 6,
   "title": "My quiz",
@@ -179,7 +136,7 @@ The response will be a JSON again. A sample is provided below:
 #### Sample request and response
 URL: `https://project-run.herokuapp.com/quizzes/6`.
 Response:
-```
+```json
 {
   "id": 6,
   "title": "My quiz",
@@ -259,7 +216,7 @@ Response:
 
 `POST` request to `https://project-run.herokuapp.com/quiz/:id/check`
 
-```
+```json
 Sample JSON request
 {
    "questions":[
@@ -296,7 +253,7 @@ Sample JSON request
 
 And a sample response:
 
-```
+```json
 [
   {
     "id": 144,
