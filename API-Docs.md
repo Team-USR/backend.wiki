@@ -231,12 +231,12 @@ Sample JSON request
          "id": 12,
          "pairs":[
             {
-               "left_choice_id": sU5ccVM,
-               "right_choice_id": WoW0nS0
+               "left_choice_id": "sU5ccVM",
+               "right_choice_id": "WoW0nS0"
             },
             {
-               "left_choice_id": yjriFaM,
-               "right_choice_id": sU5ccVM
+               "left_choice_id": "yjriFaM",
+               "right_choice_id": "sU5ccVM"
             }
          ]
       },
