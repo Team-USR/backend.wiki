@@ -127,7 +127,25 @@ Will return `401` status if `Unauthorised`, otherwise 200 with a success status
         }
       ],
       "type": "match"
-    }
+    },
+    {
+      "question": "Question 4",
+      "type": "mix",
+      "sentences_attributes": [
+        {
+           "text": "main sentence is here",
+           "is_main": true
+        },
+        {
+            "text": "sentence main here is",
+            "is_main": false
+        },
+        {
+            "text": "main sentence here is",
+            "is_main": false
+        }
+       ]
+   }
   ]
 }
 ```
