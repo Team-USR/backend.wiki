@@ -275,35 +275,48 @@ Will return `401` status if `Unauthorised`, otherwise 200 with a success status
 ```json
 Sample JSON request
 {
-   "questions":[
-      // single_choice
-      {
-         "id": 11, // id of the question
-         "answer_id": 8
-      },
-      // match
-      {
-         "id": 12,
-         "pairs":[
+	"questions":[
+		{
+			"id": 36,
+			"answer_id": 61
+		},
+		{
+			"id": 37,
+			"pairs":[
             {
-               "left_choice_id": "sU5ccVM",
-               "right_choice_id": "WoW0nS0"
+               "left_choice_id": "vV90HjE",
+               "right_choice_id": "MGZfc9k"
             },
             {
-               "left_choice_id": "yjriFaM",
-               "right_choice_id": "sU5ccVM"
+               "left_choice_id": "jgmDXvE",
+               "right_choice_id": "KLDiI40"
             }
          ]
-      },
-      // multiple_choice
-      {
-         "id":15,
-         "answer_ids":[
-            18,
-            19
-         ]
-      }
-   ]
+		},
+		{
+			"id": 38,
+			"answer_ids": [
+				63,
+				64
+				]
+		},
+		{
+			"id": 39,
+			"answer": [
+	              "main",
+	              "sentence",
+	              "here",
+	              "is"
+	            ]
+		},
+		{
+			"id": 40,
+			"answer_gaps": [
+				"text 1",
+				"text 2",
+				"text 3"]
+		}
+		]
 }
 ```
 
@@ -312,33 +325,48 @@ And a sample response:
 ```json
 [
   {
-    "id": 144,
-    "correct": false,
-    "correct_answer": 143
-  },
-  {
-    "id": 145,
+    "id": 36,
     "correct": true,
-    "correct_answers": [
-      145
-    ]
+    "correct_answer": 61
   },
   {
-    "id": 146,
+    "id": 37,
     "correct": true,
     "correct_pairs": [
       {
-        "left_choice_id": "nxY42Io",
-        "right_choice_id": "pQgsn1k"
+        "left_choice_id": "vV90HjE",
+        "right_choice_id": "MGZfc9k"
       },
       {
-        "left_choice_id": "QszYLpY",
-        "right_choice_id": "iCU32PE"
-      },
-      {
-        "left_choice_id": "cPxptoc",
-        "right_choice_id": "eLquggI"
+        "left_choice_id": "jgmDXvE",
+        "right_choice_id": "KLDiI40"
       }
+    ]
+  },
+  {
+    "id": 38,
+    "correct": true,
+    "correct_answers": [
+      63,
+      64
+    ]
+  },
+  {
+    "id": 39,
+    "correct": true,
+    "correct_sentences": [
+      "main sentence here is",
+      "sentence main here is",
+      "main sentence is here"
+    ]
+  },
+  {
+    "id": 40,
+    "correct": false,
+    "correct_gaps": [
+      "text 3",
+      "text 2",
+      "text 1"
     ]
   }
 ]
