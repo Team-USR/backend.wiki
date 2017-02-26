@@ -13,6 +13,8 @@ The response will be a JSON again. A sample is provided below:
 }
 ```
 
+Authenticated resources will have `Authenticated resource` in the title
+
 ### Using authentication
 You need to send the JWT token as an `Authentication` header as following `Bearer jwt_token`.
 Example for the JWT from the last response 
@@ -67,7 +69,7 @@ The params permitted are the following
 ```
 
 ## Quiz
-### Creating a quiz
+### Creating a quiz (Authenticated resource)
 
 `POST` request to `https://project-run.herokuapp.com/quizzes`.
 #### Request:
