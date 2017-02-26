@@ -70,160 +70,199 @@ Will return `401` status if `Unauthorised`, otherwise 200 with a success status
 ### Creating a quiz
 
 `POST` request to `https://project-run.herokuapp.com/quizzes`.
-
+#### Request:
+```json
+{
+      "quiz": {
+        "title": "My quiz",
+        "questions_attributes": [
+          {
+            "question": "Question 1",
+            "type": "single_choice",
+            "answers_attributes": [
+              {
+                "answer": "Answer 1",
+                "is_correct": false
+              },
+              {
+                "answer": "Answer 2",
+                "is_correct": true
+              }
+            ]
+          },
+          {
+            "question": "Question 2",
+            "type": "match",
+            "pairs_attributes": [
+              {
+                "left_choice": "left 1",
+                "right_choice": "right 1"
+              },
+              {
+                "left_choice": "left 2",
+                "right_choice": "right 2"
+              }
+            ]
+          },
+          {
+            "question": "Question 3",
+            "type": "multiple_choice",
+            "answers_attributes": [
+              {
+                "answer": "Answer 1",
+                "is_correct": false
+              },
+              {
+                "answer": "Answer 2",
+                "is_correct": true
+              },
+              {
+                "answer": "Answer 3",
+                "is_correct": true
+              },
+              {
+                "answer": "Answer 4",
+                "is_correct": false
+              },
+              {
+                "answer": "Answer 5",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "question": "Question 4",
+            "type": "mix",
+            "sentences_attributes": [
+              {
+                "text": "main sentence is here",
+                "is_main": true
+              },
+              {
+                "text": "sentence main here is",
+                "is_main": false
+              },
+              {
+                "text": "main sentence here is",
+                "is_main": false
+              }
+            ]
+          },
+          {
+            "question": "Question 5",
+            "type": "cloze",
+            "cloze_sentence_attributes": {
+              "text": "test {1} before {2} after {3}"
+            },
+            "gaps_attributes": [
+              {
+                "gap_text": "text 1",
+                "hint_attributes":
+                  {
+                    "hint_text": "hint 1"
+                  }
+              },
+              {
+                "gap_text": "text 2"
+              },
+              {
+                "gap_text": "text 3"
+              }
+            ]
+          }
+        ]
+      }
+    }
+```
 #### Response:
 ```json
 {
-  "id": 6,
+  "id": 18,
   "title": "My quiz",
   "questions": [
     {
-      "id": 10,
-      "question": "Question 1",
-      "type": "multiple_choice",
-      "answers": [
-        {
-          "id": 22,
-          "answer": "Answer 5"
-        },
-        {
-          "id": 21,
-          "answer": "Answer 4"
-        },
-        {
-          "id": 20,
-          "answer": "Answer 3"
-        },
-        {
-          "id": 19,
-          "answer": "Answer 2"
-        },
-        {
-          "id": 18,
-          "answer": "Answer 1"
-        }
-      ]
-    },
-    {
-      "id": 11,
+      "id": 36,
       "question": "Question 1",
       "type": "single_choice",
       "answers": [
         {
-          "id": 24,
-          "answer": "Answer 2"
+          "id": 60,
+          "answer": "Answer 1"
         },
         {
-          "id": 23,
-          "answer": "Answer 1"
+          "id": 61,
+          "answer": "Answer 2"
         }
       ]
     },
     {
-      "id": 12,
+      "id": 37,
       "question": "Question 2",
       "left": [
         {
-          "id": "WoW0nS0", // Unique ID to be used by the front end
-          "answer": "left 1"
+          "id": "vV90HjE",
+          "answer": "left 2"
         },
         {
-          "id": "yjriFaM",
-          "answer": "left 2"
+          "id": "jgmDXvE",
+          "answer": "left 1"
         }
       ],
       "right": [
         {
-          "id": "QSpKSFs",
+          "id": "KLDiI40",
           "answer": "right 1"
         },
         {
-          "id": "sU5ccVM",
+          "id": "MGZfc9k",
           "answer": "right 2"
         }
       ],
       "type": "match"
-    }
-  ]
-}
-```
-
-### Getting a quiz
-`GET` request to `https://project-run.herokuapp.com/quizzes/:id`. You can also get all the quizzes available by making a `GET` request to `https://project-run.herokuapp.com/quizzes/`.
-#### Sample request and response
-URL: `https://project-run.herokuapp.com/quizzes/6`.
-Response:
-```json
-{
-  "id": 6,
-  "title": "My quiz",
-  "questions": [
+    },
     {
-      "id": 10,
-      "question": "Question 1",
+      "id": 38,
+      "question": "Question 3",
       "type": "multiple_choice",
       "answers": [
         {
-          "id": 22,
-          "answer": "Answer 5"
+          "id": 62,
+          "answer": "Answer 1"
         },
         {
-          "id": 21,
-          "answer": "Answer 4"
+          "id": 63,
+          "answer": "Answer 2"
         },
         {
-          "id": 20,
+          "id": 64,
           "answer": "Answer 3"
         },
         {
-          "id": 19,
-          "answer": "Answer 2"
+          "id": 65,
+          "answer": "Answer 4"
         },
         {
-          "id": 18,
-          "answer": "Answer 1"
+          "id": 66,
+          "answer": "Answer 5"
         }
       ]
     },
     {
-      "id": 11,
-      "question": "Question 1",
-      "type": "single_choice",
-      "answers": [
-        {
-          "id": 24,
-          "answer": "Answer 2"
-        },
-        {
-          "id": 23,
-          "answer": "Answer 1"
-        }
+      "id": 39,
+      "question": "Question 4",
+      "type": "mix",
+      "words": [
+        "main",
+        "sentence",
+        "is",
+        "here"
       ]
     },
     {
-      "id": 12,
-      "question": "Question 2",
-      "left": [
-        {
-          "id": "WoW0nS0",
-          "answer": "left 1"
-        },
-        {
-          "id": "yjriFaM",
-          "answer": "left 2"
-        }
-      ],
-      "right": [
-        {
-          "id": "QSpKSFs",
-          "answer": "right 1"
-        },
-        {
-          "id": "sU5ccVM",
-          "answer": "right 2"
-        }
-      ],
-      "type": "match"
+      "id": 40,
+      "question": "Question 5",
+      "type": "Questions::Cloze",
+      "sentence": "test {1} before {2} after {3}"
     }
   ]
 }
