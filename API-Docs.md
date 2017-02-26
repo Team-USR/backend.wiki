@@ -371,3 +371,11 @@ And a sample response:
   }
 ]
 ```
+
+## Groups
+Creating a new `Group` can be done by making a `POST` request to `https://project-run.herokuapp.com/groups` with the following parameters :
+```json
+{
+    "name": "Name of the Group"
+}
+```
