@@ -1,5 +1,7 @@
 # USR API Documentation
 
+[[Authentication|Authentication]]
+
 ## Users
 ### Creating a new user 
 
