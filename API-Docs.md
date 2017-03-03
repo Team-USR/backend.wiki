@@ -1,49 +1,7 @@
 # USR API Documentation
 
 [[Authentication|Authentication]]
-
-## Users
-### Creating a new user 
-
-To create a new user you will have to create a new `POST` request to the following URL: `https://project-run.herokuapp.com/users`.
-The body of the request should contain the name, email and password.
-A sample JSON of the request is:
-
-```json
-{
-   "user":{
-      "name":"John Doe",
-      "email":"john.doe@gmail.com",
-      "password":"dkjIUm21"
-   }
-}
-```
-
-The response will be a JSON again. A sample is provided below:
-```json
-{
-  "id": 4,
-  "name": "John Doe",
-  "email": "john.doe@gmail.com",
-  "password_digest": "$2a$10$XtDtrOH2Pq0fV/g60yNQF.3jafd6I/TX8KeDzL94onQpbCIc53i.2",
-  "created_at": "2017-02-21T20:06:44.583Z",
-  "updated_at": "2017-02-21T20:06:44.583Z"
-}
-```
-
-### Editing an user (Authenticated resource)
-`PATCH` to `https://project-run.herokuapp.com/users/:id` for updating user with `:id`. This is an authenticated resource so you will receive a `401` if the token sent doesn't have modifying permissions for that user.
-
-The params permitted are the following
-```json
-{
-   "user":{
-      "name":"John Doe",
-      "email":"john.doe@gmail.com",
-      "password":"dkjIUm21"
-   }
-}
-```
+[[Users|Users]]
 
 ## Quiz
 ### Creating a quiz (Authenticated resource)
