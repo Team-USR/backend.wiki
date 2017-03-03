@@ -272,6 +272,14 @@ The params permitted are the following
 }
 ```
 
+### Getting all quizzes
+
+`GET` request to `https://project-run.herokuapp.com/quizzes`
+
+### Getting a specific quiz
+
+`GET` request to `https://project-run.herokuapp.com/quizzes/:id`
+
 ### Checking the answers of a quiz
 
 `POST` request to `https://project-run.herokuapp.com/quiz/:id/check`
