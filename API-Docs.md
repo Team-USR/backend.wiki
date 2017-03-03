@@ -2,6 +2,7 @@
 
 - [[Authentication|Authentication]]
 - [[Users|Users]]
+- [[Groups|Groups]]
 
 ## Quiz
 ### Creating a quiz (Authenticated resource)
