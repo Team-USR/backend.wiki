@@ -1,2 +1,6 @@
 - [[Home|Home]]
 - [[API Documentation|API-Docs]]
+   - [[Authentication|Authentication]]
+   - [[Users|Users]]
+   - [[Groups|Groups]]
+   - [[Quizzes|Quizzes]]
