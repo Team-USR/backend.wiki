@@ -1,7 +1,7 @@
 # USR API Documentation
 
-[[Authentication|Authentication]]
-[[Users|Users]]
+- [[Authentication|Authentication]]
+- [[Users|Users]]
 
 ## Quiz
 ### Creating a quiz (Authenticated resource)
