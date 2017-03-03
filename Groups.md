@@ -1,0 +1,12 @@
+### Creating a new group
+Creating a new `Group` can be done by making a `POST` request to `https://project-run.herokuapp.com/groups` with the following parameters :
+```json
+{
+    "name": "Name of the Group"
+}
+```
+
+### Adding/Removing an user to a group
+Making an user part of a group can be done by making a `POST` request to `https://project-run.herokuapp.com/groups/[group_id]/add?user_id=[user_id]`
+
+Removing an user from a group can be done by making a `POST` request to``https://project-run.herokuapp.com/groups/[group_id]/delete?user_id=[user_id]`
