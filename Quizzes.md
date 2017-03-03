@@ -1,4 +1,14 @@
-## Quiz
+### Getting all quizzes
+
+`GET` request to `https://project-run.herokuapp.com/quizzes`
+
+### Getting user's quizzes (Authenticated Resource)
+`GET` request to `https://project-run.herokuapp.com/quizzes/mine`
+
+### Getting a specific quiz
+
+`GET` request to `https://project-run.herokuapp.com/quizzes/:id`
+
 ### Creating a quiz (Authenticated resource)
 
 `POST` request to `https://project-run.herokuapp.com/quizzes`.
@@ -199,14 +209,6 @@
   ]
 }
 ```
-
-### Getting all quizzes
-
-`GET` request to `https://project-run.herokuapp.com/quizzes`
-
-### Getting a specific quiz
-
-`GET` request to `https://project-run.herokuapp.com/quizzes/:id`
 
 ### Checking the answers of a quiz
 
