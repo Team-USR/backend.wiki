@@ -1,7 +1,5 @@
+We are currently using JWT for authentication
 
-
-## Authentication
-We use JWT for authentication
 ### Getting a token
 `POST` request to `https://project-run.herokuapp.com/user_token`.
 
