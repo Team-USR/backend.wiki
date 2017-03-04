@@ -322,5 +322,5 @@ The format is fairly similar to the create request. The only difference is the f
 If you want to destroy a model you have to add property `_destroy: 1` to it's hash
 
 Example of request for quiz with the following questions
-`
+
 - 1 single choice question (id = 1) with two answers (ids = [1, 2])
