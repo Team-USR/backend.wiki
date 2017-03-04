@@ -327,7 +327,7 @@ The format is fairly similar to the create request. The only difference is the f
 If you want to destroy a model you have to add property `_destroy: 1` to it's hash
 
 Example of adding a new question (at the end right now - will add ordering later)
-```
+```json
 {
 	"quiz": {
 		"title": "231",
@@ -350,3 +350,11 @@ Example of adding a new question (at the end right now - will add ordering later
 	}
 }
 ```
+
+Example of updating the quiz title
+```json
+{
+  "quiz": {
+    "title": "new title"
+  }
+}
