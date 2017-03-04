@@ -313,3 +313,14 @@ And a sample response:
   }
 ]
 ```
+
+### Updating a Quiz (Authenticated Resource)
+
+`PATCH` request to `https://project-run.herokuapp.com/quiz/:id`
+
+The format is fairly similar to the create request. The only difference is the following - if you want to edit an existing model (question, answer, pair etc.) you have to include `id:` in it's hash.
+If you want to destroy a model you have to add property `_destroy: 1` to it's hash
+
+Example of request for quiz with the following questions
+`
+- 1 single choice question (id = 1) with two answers (ids = [1, 2])
