@@ -330,7 +330,6 @@ Example of adding a new question (at the end right now - will add ordering later
 ```json
 {
 	"quiz": {
-		"title": "231",
 		"questions_attributes": [
 			{
 				"question": "text",
@@ -358,3 +357,18 @@ Example of updating the quiz title
     "title": "new title"
   }
 }
+```
+
+Example of removing a question
+```json
+{
+	"quiz": {
+		"questions_attributes": [
+			{
+				"id": "6",
+				"_destroy": "1"
+			}
+		]
+	}
+}
+```
