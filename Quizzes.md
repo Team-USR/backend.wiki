@@ -372,3 +372,17 @@ Example of removing a question
 	}
 }
 ```
+
+Example of editing a question's question attribute
+```json
+{
+	"quiz": {
+		"questions_attributes": [
+			{
+				"id": "5",
+				"question": "new question"
+			}
+		]
+	}
+}
+```
