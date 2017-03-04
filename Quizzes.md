@@ -314,6 +314,11 @@ And a sample response:
 ]
 ```
 
+### Getting a quiz for edit (Authenticated Resource)
+`GET` request to `https://project-run.herokuapp.com/quiz/:id/edit`
+
+You need this request because the `show` action (`GET` request to `https://project-run.herokuapp.com/quiz/:id`) doesn't include things like the correct sentence, the pairs for match questions etc. - This will return all the details you need - including ids.
+
 ### Updating a Quiz (Authenticated Resource)
 
 `PATCH` request to `https://project-run.herokuapp.com/quiz/:id`
@@ -321,6 +326,27 @@ And a sample response:
 The format is fairly similar to the create request. The only difference is the following - if you want to edit an existing model (question, answer, pair etc.) you have to include `id:` in it's hash.
 If you want to destroy a model you have to add property `_destroy: 1` to it's hash
 
-Example of request for quiz with the following questions
-
-- 1 single choice question (id = 1) with two answers (ids = [1, 2])
+Example of adding a new question (at the end right now - will add ordering later)
+```
+{
+	"quiz": {
+		"title": "231",
+		"questions_attributes": [
+			{
+				"question": "text",
+				"type": "single_choice",
+				"answers_attributes": [
+					{
+						"answer": "Answer 1",
+					    "is_correct": false
+					},
+					{
+				    	"answer": "Answer 2",
+					    "is_correct": true
+					}
+				]
+			}
+		]
+	}
+}
+```
