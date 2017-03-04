@@ -315,7 +315,7 @@ And a sample response:
 ```
 
 ### Getting a quiz for edit (Authenticated Resource)
-`GET` request to `https://project-run.herokuapp.com/quiz/:id/edit`
+`GET` request to `https://project-run.herokuapp.com/quizzes/:id/edit`
 
 You need this request because the `show` action (`GET` request to `https://project-run.herokuapp.com/quiz/:id`) doesn't include things like the correct sentence, the pairs for match questions etc. - This will return all the details you need - including ids.
 
