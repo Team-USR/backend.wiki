@@ -324,3 +324,34 @@ You need this request because the `show` action (`GET` request to `https://proje
 `PATCH` request to `https://project-run.herokuapp.com/quiz/:id`
 
 The format is exactly the same as `create` - questions sent will override existing questions
+
+### Assigning a Quiz to a specific Group
+
+In order to make make a quiz available in a certain group you can do a `POST` request to `https://project-run.herokuapp.com/quizzes/[quiz_id]/for_groups`. 
+A sample request params can look like this: 
+```json
+{
+	"groups": [
+		{
+			"group_name": "Group 1"
+		},
+		{
+			"group_name": "Group 2"
+		}
+		]
+}
+```
+And a sample response:
+```json
+[
+              {
+                "quiz_id": 1,
+                "group_id": 1
+              },
+              {
+                "quiz_id": 1,
+                "group_id": 2
+              }
+            ]
+```
+If the request tries to assign a quiz to a group again or the specified groups don't exist, the response will contain an error.
