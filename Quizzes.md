@@ -334,5 +334,5 @@ A sample request params will contatin the ids of the groups like this:
    1,
    2
 }
-
+```
 If the request tries to assign a quiz to a group again or the specified groups don't exist, the response body will contatin an error.
