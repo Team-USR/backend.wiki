@@ -18,12 +18,12 @@ A sample response to that kind of request could be :
 ```json
 [
   {
-    "quiz_id": 1,
-    "quiz_title": "My quiz"
+    "id": 1,
+    "title": "My quiz"
   },
   {
-    "quiz_id": 7,
-    "quiz_title": "My quiz"
+    "id": 7,
+    "title": "My quiz"
   }
 ]
 ```
