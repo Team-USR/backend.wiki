@@ -19,11 +19,11 @@ A sample response to that kind of request could be :
 [
   {
     "id": 1,
-    "title": "My quiz"
+    "title": "My quiz 1"
   },
   {
     "id": 7,
-    "title": "My quiz"
+    "title": "My quiz 2"
   }
 ]
 ```
