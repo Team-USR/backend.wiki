@@ -27,15 +27,13 @@ The response will be a JSON again. A sample is provided below:
 ```
 
 ### Editing an user (Authenticated resource)
-`PATCH` to `https://project-run.herokuapp.com/users/:id` for updating user with `:id`. This is an authenticated resource so you will receive a `401` if the token sent doesn't have modifying permissions for that user.
+`PATCH` to `https://project-run.herokuapp.com/users/ for updating user with `:id`. This is an authenticated resource so you will receive a `401` if the token sent doesn't have modifying permissions for that user.
 
 The params permitted are the following
 ```json
 {
-   "user":{
       "name":"John Doe",
       "email":"john.doe@gmail.com",
       "password":"dkjIUm21"
-   }
 }
 ```
