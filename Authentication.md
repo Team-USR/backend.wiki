@@ -1,4 +1,4 @@
-We are currently using JWT for authentication
+We are currently using Devise Auth Token for authentication
 
 ### Getting a token
 `POST` request to `https://project-run.herokuapp.com/user_token`.
