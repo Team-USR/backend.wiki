@@ -4,3 +4,4 @@
    - [[Users|Users]]
    - [[Groups|Groups]]
    - [[Quizzes|Quizzes]]
+   - [[Categories|Categories]]
