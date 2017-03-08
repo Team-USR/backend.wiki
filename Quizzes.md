@@ -340,4 +340,4 @@ A sample request params will contatin the ids of the groups like this:
 If the request tries to assign a quiz to a group again or the specified groups don't exist, the response body will contatin an error.
 
 ### Publish a quiz (Authenticated resource)
-`POST` request to `https://project-run.herokuapp.com/quizzes/:quiz_id]/publish`. 
+`POST` request to `https://project-run.herokuapp.com/quizzes/:quiz_id/publish`. 
