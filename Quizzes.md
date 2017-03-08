@@ -317,12 +317,14 @@ And a sample response:
 ### Getting a quiz for edit (Authenticated Resource)
 `GET` request to `https://project-run.herokuapp.com/quizzes/:id/edit`
 
+If the quiz is already published you will receive an error.
+
 You need this request because the `show` action (`GET` request to `https://project-run.herokuapp.com/quiz/:id`) doesn't include things like the correct sentence, the pairs for match questions etc. - This will return all the details you need - including ids.
 
 ### Updating a Quiz (Authenticated Resource)
 
 `PATCH` request to `https://project-run.herokuapp.com/quiz/:id`
-
+If the quiz is already published you will receive an error.
 The format is exactly the same as `create` - questions sent will override existing questions
 
 ### Assigning a Quiz to a specific Group
