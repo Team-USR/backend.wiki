@@ -210,9 +210,9 @@
 }
 ```
 
-### Checking the answers of a quiz
+### Submitting the answers of a quiz
 
-`POST` request to `https://project-run.herokuapp.com/quiz/:id/check`
+`POST` request to `https://project-run.herokuapp.com/quiz/:id/submit`
 
 ```json
 Sample JSON request
