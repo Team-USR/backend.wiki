@@ -6,11 +6,9 @@ A sample JSON of the request is:
 
 ```json
 {
-   "user":{
-      "name":"John Doe",
-      "email":"john.doe@gmail.com",
-      "password":"dkjIUm21"
-   }
+  "name":"John Doe",
+  "email":"john.doe@gmail.com",
+  "password":"dkjIUm21"
 }
 ```
 
