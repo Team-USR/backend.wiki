@@ -8,6 +8,119 @@
 ### Getting a specific quiz (Authenticated resource
 
 `GET` request to `https://project-run.herokuapp.com/quizzes/:id`
+### Response
+A dictionary with two objects:
+* `quiz`
+* `quiz_session`
+Example:
+```json
+{
+   "quiz":{
+      "id":18,
+      "title":"My quiz",
+      "questions":[
+         {
+            "id":36,
+            "question":"Question 1",
+            "type":"single_choice",
+            "answers":[
+               {
+                  "id":60,
+                  "answer":"Answer 1"
+               },
+               {
+                  "id":61,
+                  "answer":"Answer 2"
+               }
+            ]
+         },
+         {
+            "id":37,
+            "question":"Question 2",
+            "left":[
+               {
+                  "id":"vV90HjE",
+                  "answer":"left 2"
+               },
+               {
+                  "id":"jgmDXvE",
+                  "answer":"left 1"
+               }
+            ],
+            "right":[
+               {
+                  "id":"KLDiI40",
+                  "answer":"right 1"
+               },
+               {
+                  "id":"MGZfc9k",
+                  "answer":"right 2"
+               }
+            ],
+            "type":"match"
+         },
+         {
+            "id":38,
+            "question":"Question 3",
+            "type":"multiple_choice",
+            "answers":[
+               {
+                  "id":62,
+                  "answer":"Answer 1"
+               },
+               {
+                  "id":63,
+                  "answer":"Answer 2"
+               },
+               {
+                  "id":64,
+                  "answer":"Answer 3"
+               },
+               {
+                  "id":65,
+                  "answer":"Answer 4"
+               },
+               {
+                  "id":66,
+                  "answer":"Answer 5"
+               }
+            ]
+         },
+         {
+            "id":39,
+            "question":"Question 4",
+            "type":"mix",
+            "words":[
+               "main",
+               "sentence",
+               "is",
+               "here"
+            ]
+         },
+         {
+            "id":40,
+            "question":"Question 5",
+            "type":"Questions::Cloze",
+            "sentence":"test {1} before {2} after {3}"
+         }
+      ]
+   },
+   "quiz_session":{
+      "state":"in_progress",
+      "metadata":{
+         "1":{
+            "answer_id":1
+         },
+         "3":{
+            "answer_ids":[
+               6,
+               7
+            ]
+         }
+      }
+   }
+}
+```
 
 ### Creating a quiz (Authenticated resource)
 
