@@ -31,6 +31,6 @@ Will take a JSON with the session and it will save it
 
 TODO: ADD RESPONSE
 
-### Submitting a quiz
+### Submitting a quiz (Authenticated resource)
 
 When submitting a quiz (was previously called `check`), the session associated to the quiz will change its `state` from `in_progress` to `submitted`. For more details on how to `submit` go [here](https://github.com/Team-USR/backend/wiki/Quizzes#checking-the-answers-of-a-quiz)
