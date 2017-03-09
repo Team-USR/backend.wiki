@@ -29,7 +29,7 @@ Will take a JSON with the session and it will save it
 }
 ```
 
-TODO: ADD RESPONSE
+Response
 
 ```json
 {
