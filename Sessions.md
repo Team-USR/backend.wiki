@@ -6,7 +6,7 @@ A session has the following properties:
 
 A new session will be created when [show](https://github.com/Team-USR/backend/wiki/Quizzes#getting-a-specific-quiz) is called.
 
-### Saving a session
+### Saving a session (Authenticated resource)
 
 `POST` request to `https://project-run.herokuapp.com/quizzes/:id/save`
 Will take a JSON with the session and it will save it
