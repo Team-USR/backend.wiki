@@ -10,7 +10,7 @@ A new session will be created when [show](https://github.com/Team-USR/backend/wi
 
 `POST` request to `https://project-run.herokuapp.com/quizzes/:id/save`
 Will take a JSON with the session and it will save it
-```
+```json
 {
     "questions":[
         {
@@ -30,6 +30,23 @@ Will take a JSON with the session and it will save it
 ```
 
 TODO: ADD RESPONSE
+
+```json
+{
+  "state": "in_progress",
+  "metadata": {
+    "1": {
+      "answer_id": 1
+    },
+    "3": {
+      "answer_ids": [
+        6,
+        7
+      ]
+    }
+  }
+}
+```
 
 ### Submitting a quiz (Authenticated resource)
 
