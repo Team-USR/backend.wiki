@@ -2,10 +2,10 @@
 
 `GET` request to `https://project-run.herokuapp.com/quizzes`
 
-### Getting user's quizzes (Authenticated Resource)
+### Getting user's quizzes (Authenticated resource)
 `GET` request to `https://project-run.herokuapp.com/quizzes/mine`
 
-### Getting a specific quiz
+### Getting a specific quiz (Authenticated resource
 
 `GET` request to `https://project-run.herokuapp.com/quizzes/:id`
 
