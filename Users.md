@@ -35,3 +35,21 @@ The params permitted are the following
       "password":"dkjIUm21"
 }
 ```
+
+### Showing which groups are managed by the user
+`GET` request to `https://project-run.herokuapp.com/users/mine/groups` 
+A sample response for this request: 
+```json
+[
+  {
+    "id": 1,
+    "name": "Group use2",
+    "creator": "mihnea@gmail.com"
+  },
+  {
+    "id": 2,
+    "name": "Group us2",
+    "creator": "mihnea@gmail.com"
+  }
+]
+```
