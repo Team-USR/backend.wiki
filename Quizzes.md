@@ -321,7 +321,7 @@ If the quiz is already published you will receive an error.
 
 You need this request because the `show` action (`GET` request to `https://project-run.herokuapp.com/quiz/:id`) doesn't include things like the correct sentence, the pairs for match questions etc. - This will return all the details you need - including ids.
 
-### Updating a Quiz (Authenticated Resource)
+### Updating a Quiz (Authenticated resource)
 
 `PATCH` request to `https://project-run.herokuapp.com/quiz/:id`
 If the quiz is already published you will receive an error.
