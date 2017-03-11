@@ -71,3 +71,17 @@ A sample response for this request:
   }
 ]
 ```
+
+### Showing all user's quizzes from all groups
+
+'GET' request to `https://project-run.herokuapp.com/users/mine/quizzes`
+
+```json
+[
+  {
+    "id": 3,
+    "title": "My quiz",
+    "status": "not_started"
+  }
+]
+```
