@@ -33,7 +33,7 @@ A sample response to that kind of request could be :
 `POST` request to `https://project-run.herokuapp.com/groups/[group_id]/quizzes_update` with the following format
 ```
 [
-  quiz_id_1, ..., quiz_id_n
+  quizzes: [quiz_id_1, ..., quiz_id_n]
 ]
 
 ### Destroying a group
