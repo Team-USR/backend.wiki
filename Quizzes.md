@@ -445,10 +445,9 @@ The format is exactly the same as `create` - questions sent will override existi
 In order to make make a quiz available in a certain group you can do a `POST` request to `https://project-run.herokuapp.com/quizzes/[quiz_id]/for_groups`. 
 A sample request params will contatin the ids of the groups like this: 
 ```json
-[ 
-   1,
-   2
-]
+{
+ groups: [id1, id2] 
+}
 ```
 If the request tries to assign a quiz to a group again or the specified groups don't exist, the response body will contatin an error.
 
