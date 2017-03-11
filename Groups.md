@@ -38,3 +38,17 @@ A sample response to that kind of request could be :
 ```
 ### Destroying a group
 `DELETE` to `https://project-run.herokuapp.com/groups/[group_id]`
+
+### Showing the students in a group
+`GET` request to `https://project-run.herokuapp.com/groups/[group_id]/students`
+
+Sample response: 
+```json
+[
+  {
+    "id": 2,
+    "name": "m",
+    "email": "m@gmail.com"
+  }
+]
+```
