@@ -35,6 +35,6 @@ A sample response to that kind of request could be :
 {
   "quizzes": [quiz_id_1, ..., quiz_id_n]
 }
-
+```
 ### Destroying a group
 `DELETE` to `https://project-run.herokuapp.com/groups/[group_id]`
