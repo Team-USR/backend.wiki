@@ -31,10 +31,10 @@ A sample response to that kind of request could be :
 
 ### Updating the quizzes for a group (Authenticated resource)
 `POST` request to `https://project-run.herokuapp.com/groups/[group_id]/quizzes_update` with the following format
-```
-[
-  quizzes: [quiz_id_1, ..., quiz_id_n]
-]
+```json
+{
+  "quizzes": [quiz_id_1, ..., quiz_id_n]
+}
 
 ### Destroying a group
 `DELETE` to `https://project-run.herokuapp.com/groups/[group_id]`
