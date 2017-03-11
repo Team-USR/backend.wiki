@@ -85,3 +85,15 @@ A sample response for this request:
   }
 ]
 ```
+
+### Searching for a user 
+
+`POST` request at `https://project-run.herokuapp.com/users/search` with the following parameters:
+
+```json
+{
+  "input": "user_name"
+}
+```
+
+The request will return the best match for name and email and alternative matched for name and email.
