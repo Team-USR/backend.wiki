@@ -72,9 +72,9 @@ A sample response for this request:
 ]
 ```
 
-### Showing all user's quizzes from all groups
+### Showing all user's quizzes from all groups (Authenticated resource)
 
-'GET' request to `https://project-run.herokuapp.com/users/mine/quizzes`
+`GET` request to `https://project-run.herokuapp.com/users/mine/quizzes`
 
 ```json
 [
