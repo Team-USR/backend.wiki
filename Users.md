@@ -92,7 +92,7 @@ A sample response for this request:
 
 ```json
 {
-  "input": "user_name"
+  "input": "what_to_look_for"
 }
 ```
 
