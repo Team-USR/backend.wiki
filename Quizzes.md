@@ -454,3 +454,6 @@ If the request tries to assign a quiz to a group again or the specified groups d
 
 ### Publish a quiz (Authenticated resource)
 `POST` request to `https://project-run.herokuapp.com/quizzes/:quiz_id/publish`. 
+
+### Destroying a quiz
+`DELETE` to `https://project-run.herokuapp.com/quizzes/[quiz_id]`
