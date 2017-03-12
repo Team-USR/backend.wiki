@@ -52,3 +52,17 @@ Sample response:
   }
 ]
 ```
+
+### Updating the students in a group
+`POST` request to `https://project-run.herokuapp.com/groups/[group_id]/users_update` with the following parameters:
+
+```json
+{
+          "users": [
+            user.id,
+            user1.id,
+            user2.id
+          ]
+        }
+```
+To bear in mind that the users array that you pass to the request should always include the admins of the group.
