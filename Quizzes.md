@@ -23,6 +23,7 @@ Example:
             "id":36,
             "question":"Question 1",
             "type":"single_choice",
+            "points": 1,
             "answers":[
                {
                   "id":60,
@@ -37,6 +38,7 @@ Example:
          {
             "id":37,
             "question":"Question 2",
+            "points": 1,
             "left":[
                {
                   "id":"vV90HjE",
@@ -63,6 +65,7 @@ Example:
             "id":38,
             "question":"Question 3",
             "type":"multiple_choice",
+            "points": 1,
             "answers":[
                {
                   "id":62,
@@ -90,6 +93,7 @@ Example:
             "id":39,
             "question":"Question 4",
             "type":"mix",
+            "points": 1,
             "words":[
                "main",
                "sentence",
@@ -101,6 +105,7 @@ Example:
             "id":40,
             "question":"Question 5",
             "type":"Questions::Cloze",
+            "points": 1,
             "sentence":"test {1} before {2} after {3}"
          }
       ]
@@ -134,6 +139,7 @@ Example:
           {
             "question": "Question 1",
             "type": "single_choice",
+            "points": 1,
             "answers_attributes": [
               {
                 "answer": "Answer 1",
@@ -148,6 +154,7 @@ Example:
           {
             "question": "Question 2",
             "type": "match",
+            "points": 1,
             "pairs_attributes": [
               {
                 "left_choice": "left 1",
@@ -162,6 +169,7 @@ Example:
           {
             "question": "Question 3",
             "type": "multiple_choice",
+            "points": 1,
             "answers_attributes": [
               {
                 "answer": "Answer 1",
@@ -188,6 +196,7 @@ Example:
           {
             "question": "Question 4",
             "type": "mix",
+            "points": 1,
             "sentences_attributes": [
               {
                 "text": "main sentence is here",
@@ -206,6 +215,7 @@ Example:
           {
             "question": "Question 5",
             "type": "cloze",
+            "points": 1,
             "cloze_sentence_attributes": {
               "text": "test {1} before {2} after {3}"
             },
@@ -239,6 +249,7 @@ Example:
       "id": 36,
       "question": "Question 1",
       "type": "single_choice",
+      "points": 1,
       "answers": [
         {
           "id": 60,
@@ -253,6 +264,7 @@ Example:
     {
       "id": 37,
       "question": "Question 2",
+      "points": 1,
       "left": [
         {
           "id": "vV90HjE",
@@ -279,6 +291,7 @@ Example:
       "id": 38,
       "question": "Question 3",
       "type": "multiple_choice",
+      "points": 1,
       "answers": [
         {
           "id": 62,
@@ -306,6 +319,7 @@ Example:
       "id": 39,
       "question": "Question 4",
       "type": "mix",
+      "points": 1,
       "words": [
         "main",
         "sentence",
@@ -317,6 +331,7 @@ Example:
       "id": 40,
       "question": "Question 5",
       "type": "Questions::Cloze",
+      "points": 1,
       "sentence": "test {1} before {2} after {3}"
     }
   ]
@@ -378,53 +393,56 @@ Sample JSON request
 And a sample response:
 
 ```json
-[
-  {
-    "id": 36,
-    "correct": true,
-    "correct_answer": 61
-  },
-  {
-    "id": 37,
-    "correct": true,
-    "correct_pairs": [
-      {
-        "left_choice_id": "vV90HjE",
-        "right_choice_id": "MGZfc9k"
-      },
-      {
-        "left_choice_id": "jgmDXvE",
-        "right_choice_id": "KLDiI40"
-      }
-    ]
-  },
-  {
-    "id": 38,
-    "correct": true,
-    "correct_answers": [
-      63,
-      64
-    ]
-  },
-  {
-    "id": 39,
-    "correct": true,
-    "correct_sentences": [
-      "main sentence here is",
-      "sentence main here is",
-      "main sentence is here"
-    ]
-  },
-  {
-    "id": 40,
-    "correct": false,
-    "correct_gaps": [
-      "text 3",
-      "text 2",
-      "text 1"
-    ]
-  }
-]
+{
+  "points": 4,
+  "feeedback": [
+    {
+      "id": 36,
+      "correct": true,
+      "correct_answer": 61
+    },
+    {
+      "id": 37,
+      "correct": true,
+      "correct_pairs": [
+        {
+          "left_choice_id": "vV90HjE",
+          "right_choice_id": "MGZfc9k"
+        },
+        {
+          "left_choice_id": "jgmDXvE",
+          "right_choice_id": "KLDiI40"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "correct": true,
+      "correct_answers": [
+        63,
+        64
+      ]
+    },
+    {
+      "id": 39,
+      "correct": true,
+      "correct_sentences": [
+        "main sentence here is",
+        "sentence main here is",
+        "main sentence is here"
+      ]
+    },
+    {
+      "id": 40,
+      "correct": false,
+      "correct_gaps": [
+        "text 3",
+        "text 2",
+        "text 1"
+      ]
+    }
+  ]
+}
 ```
 
 ### Getting a quiz for edit (Authenticated Resource)
