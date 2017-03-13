@@ -3,6 +3,7 @@ A session has the following properties:
 * `user_id`
 * `state` which can be either `in_progress` or `submitted`
 * `metadata` a JSON with the completed questions and their answers that follows the same structure as before (for sample JSONs/requests, see the methods below)
+* `score` only if the state is `submitted`!
 
 A new session will be created when [show](https://github.com/Team-USR/backend/wiki/Quizzes#getting-a-specific-quiz) is called.
 
