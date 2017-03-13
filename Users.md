@@ -36,7 +36,7 @@ The params permitted are the following
 }
 ```
 
-### Showing which groups are managed by the user (Authenticated resource)
+### Showing which groups the user is in and the role in that group (Authenticated resource)
 `GET` request to `https://project-run.herokuapp.com/users/mine/groups` 
 A sample response for this request: 
 ```json
@@ -44,30 +44,14 @@ A sample response for this request:
   {
     "id": 1,
     "name": "Group use2",
-    "creator": "mihnea@gmail.com"
+    "creator": "mihnea@gmail.com",
+    "role": "admin"
   },
   {
     "id": 2,
     "name": "Group us2",
-    "creator": "mihnea@gmail.com"
-  }
-]
-```
-
-### Showing in which groups the user is in (Authenticated resource)
-`GET` request to `https://project-run.herokuapp.com/users/mine/groups_in` 
-A sample response for this request: 
-```json
-[
-  {
-    "id": 1,
-    "name": "Group use2",
-    "creator": "mihnea@gmail.com"
-  },
-  {
-    "id": 2,
-    "name": "Group us2",
-    "creator": "mihnea@gmail.com"
+    "creator": "mihnea@gmail.com",
+    "role": "student"
   }
 ]
 ```
