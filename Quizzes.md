@@ -18,6 +18,7 @@ Example:
    "quiz":{
       "id":18,
       "title":"My quiz",
+      "attempts": 1,
       "questions":[
          {
             "id":36,
@@ -135,6 +136,7 @@ Example:
 {
       "quiz": {
         "title": "My quiz",
+        "attempts": 1
         "questions_attributes": [
           {
             "question": "Question 1",
