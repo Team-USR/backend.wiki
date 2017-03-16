@@ -476,3 +476,31 @@ If the request tries to assign a quiz to a group again or the specified groups d
 
 ### Destroying a quiz
 `DELETE` to `https://project-run.herokuapp.com/quizzes/[quiz_id]`
+
+### Showing all the quiz sessions for a quiz
+`GET` request to `https://project-run.herokuapp.com/quizzes/:quiz_id/start`.
+
+Sample response:
+```json
+{
+  "quiz": {
+    "title": "My quiz",
+    "attempts": 5,
+    "creator": "test1@gmail.com",
+    "creator_name": "test1"
+  },
+  "sessions": [
+    {
+      "state": "submitted",
+      "created_at": "Created on 03/16/2017 at 04:35PM",
+      "last_updated": "Last updated on 03/16/2017 at 04:37PM",
+      "score": 0
+    },
+    {
+      "state": "in_progress",
+      "created_at": "Created on 03/16/2017 at 04:37PM",
+      "last_updated": "Last updated on 03/16/2017 at 04:37PM"
+    }
+  ]
+}
+```
