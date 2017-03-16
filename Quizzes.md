@@ -490,6 +490,7 @@ Sample response:
 ```json
 {
   "quiz": {
+    "id": 7,
     "title": "My quiz",
     "attempts": 5,
     "creator": "test1@gmail.com",
