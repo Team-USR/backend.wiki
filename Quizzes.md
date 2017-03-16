@@ -157,6 +157,10 @@ Example:
             "question": "Question 2",
             "type": "match",
             "points": 1,
+            "match_default_attributes": 
+            	{
+            		"default_text": "default"
+            	},
             "pairs_attributes": [
               {
                 "left_choice": "left 1",
@@ -267,6 +271,7 @@ Example:
       "id": 37,
       "question": "Question 2",
       "points": 1,
+      "match_default": "default",
       "left": [
         {
           "id": "vV90HjE",
