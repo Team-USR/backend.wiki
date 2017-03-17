@@ -19,6 +19,7 @@ Example:
       "id":18,
       "title":"My quiz",
       "attempts": 1,
+      "release_date": "2017-03-17",
       "questions":[
          {
             "id":36,
@@ -136,8 +137,9 @@ Example:
 ```json
 {
       "quiz": {
-        "title": "My quiz",
-        "attempts": 1
+        "title":"My quiz",
+        "attempts": 1,
+        "release_date": "2017-03-17",
         "questions_attributes": [
           {
             "question": "Question 1",
@@ -251,6 +253,7 @@ Example:
 {
   "id": 18,
   "title": "My quiz",
+  "release_date": "2017-03-17",
   "questions": [
     {
       "id": 36,
