@@ -5,3 +5,4 @@
    - [[Groups|Groups]]
    - [[Quizzes|Quizzes]]
    - [[Sessions|Sessions]]
+   - [[Statistics|Statistics]]
