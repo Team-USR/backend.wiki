@@ -4,15 +4,15 @@
 Response:
 ```json
 [
-          {
-            "group_id": 1,
-            "group_name": "My first group,
-            "average": 5.5
-          },
-          {
-            "group_id": 2,
-            "group_name": "My second group",
-            "average": 3
-          }
-        ]
+  {
+    "group_id": 1,
+    "group_name": "My first group",
+    "average": 5.5
+  },
+  {
+    "group_id": 2,
+    "group_name": "My second group",
+    "average": 3
+  }
+]
 ```
