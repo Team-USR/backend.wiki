@@ -243,6 +243,43 @@ Example:
                 "gap_text": "text 3"
               }
             ]
+          },
+          {
+            "question": "Question 6",
+            "type": "cross",
+            "metadata_attributes": {
+              "width": 4,
+              "height": 4
+            },
+            "rows_attributes": [
+              {
+                "row": "*abc"
+              },
+              {
+                "row": "*h*d"
+              },
+              {
+                "row": "*e*f"
+              },
+              {
+                "row": "***g"
+              }
+            ],
+            "hints_attributes": [
+              {
+                "hint": "abc",
+                "row": 0,
+                "column": 1,
+                "across": true
+              },
+              {
+                "hint": "h",
+                "row": 1,
+                "column": 1,
+                "across": false
+              },
+              // etc...
+            ]
           }
         ]
       }
