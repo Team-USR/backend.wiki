@@ -59,9 +59,9 @@ Sample response:
 ```json
 {
           "users": [
-            user_id,
-            user1_id,
-            user2_id
+            "email", "email", "email"
           ]
         }
 ```
+
+You will get an array with many hashes that have two attributes `email` and `status` which can either be `added` or `invited_to_join` if the user doesn't have an account. They will automatically join the group once they create their account
