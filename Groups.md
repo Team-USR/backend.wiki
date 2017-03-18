@@ -59,10 +59,9 @@ Sample response:
 ```json
 {
           "users": [
-            user.id,
-            user1.id,
-            user2.id
+            user_id,
+            user1_id,
+            user2_id
           ]
         }
 ```
-To bear in mind that the users array that you pass to the request should always include the admins of the group.
