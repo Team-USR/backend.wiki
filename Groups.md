@@ -1,3 +1,16 @@
+### Showing details of a group (Authenticated Resource) - must be admin
+`GET` request to `https://project-run.herokuapp.com/groups/id/edit`
+Will return the following json format
+```json
+{
+  "id: 1,
+  "name": "group name"
+  "admins": ["email1", "email2"],
+  "students": ["email3", "email4"],
+  "pending_invites": ["email5", "email6"]
+}
+```
+
 ### Creating a new group (Authenticated resource)
 Creating a new `Group` can be done by making a `POST` request to `https://project-run.herokuapp.com/groups` with the following parameters :
 ```json
