@@ -102,7 +102,7 @@ Sample JSON response body:
       "id": 4,
       "name": "test-group"
     },
-{
+    {
       "id": 10,
       "name": "testing groups"
     },
