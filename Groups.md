@@ -78,3 +78,38 @@ Sample response:
 ```
 
 You will get an array with many hashes that have two attributes `email` and `status` which can either be `added` or `invited_to_join` if the user doesn't have an account. They will automatically join the group once they create their account
+
+### Search for a group by its name
+`POST` request to `https://project-run.herokuapp.com/groups/search` with the following parameters:
+
+```json
+{
+	"input": "test"
+}
+```
+
+Sample JSON response body:
+```json
+{
+  "best_match_name": [
+    {
+      "id": 1,
+      "name": "test"
+    }
+],
+  "alternative_match_name": [
+    {
+      "id": 4,
+      "name": "test-group"
+    },
+{
+      "id": 10,
+      "name": "testing groups"
+    },
+    {
+      "id": 11,
+      "name": "testing for /quizzes"
+    }
+  ]
+}
+```
