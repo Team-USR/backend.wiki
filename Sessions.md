@@ -64,15 +64,41 @@ Response
 {
   "state": "in_progress",
   "metadata": {
-    "1": {
-      "answer_id": 1
-    },
-    "3": {
-      "answer_ids": [
-        6,
-        7
-      ]
-    }
+        "36": {
+			"answer_id": 61
+		},
+		"37": {
+			"pairs":[
+            {
+               "left_choice_id": "vV90HjE",
+               "right_choice_id": "MGZfc9k"
+            },
+            {
+               "left_choice_id": "jgmDXvE",
+               "right_choice_id": "KLDiI40"
+            }
+         ]
+		},
+		"38": {
+			"answer_ids": [
+				63,
+				64
+				]
+		},
+		"39": {
+			"answer": [
+	              "main",
+	              "sentence",
+	              "here",
+	              "is"
+	            ]
+		},
+		"40": {
+			"answer_gaps": [
+				"text 1",
+				"text 2",
+				"text 3"]
+		}
   }
 }
 ```
