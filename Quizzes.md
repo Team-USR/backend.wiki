@@ -409,7 +409,7 @@ Sample JSON request
                "left_choice_id": "jgmDXvE",
                "right_choice_id": "KLDiI40"
             }
-         ]
+        ]
 		},
 		{
 			"id": 38,
