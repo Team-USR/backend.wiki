@@ -16,3 +16,33 @@ Response:
   }
 ]
 ```
+
+### Getting average marks for quizzes in each group the user is in
+`GET` request to `https://project-run.herokuapp.com/statistics/marks_groups_quizzes`
+Response:
+```json
+[
+  {
+    "group_id": 4,
+    "group_name": "test-group",
+    "marks": null
+  },
+  {
+    "group_id": 9,
+    "group_name": "test-group 3",
+    "marks": null
+  },
+  {
+    "group_id": 10,
+    "group_name": "testing groups",
+    "marks": {
+      "13": [
+        {
+          "quiz_id": 13,
+          "score": 1
+        }
+      ]
+    }
+  }
+]
+```
