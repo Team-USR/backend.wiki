@@ -13,20 +13,48 @@ A new session will be created when [show](https://github.com/Team-USR/backend/wi
 Will take a JSON with the session and it will save it
 ```json
 {
-    "questions":[
-        {
-            "id": 1,
-            "answer_id": 1
-        },
-        {
-            "id": 3,
-            "answer_ids":[
-                6,
-                7
-                ]
-            
-        }
-        ]
+	"questions":[
+		{
+			"id": 36,
+			"answer_id": 61
+		},
+		{
+			"id": 37,
+			"pairs":[
+            {
+               "left_choice_id": "vV90HjE",
+               "right_choice_id": "MGZfc9k"
+            },
+            {
+               "left_choice_id": "jgmDXvE",
+               "right_choice_id": "KLDiI40"
+            }
+         ]
+		},
+		{
+			"id": 38,
+			"answer_ids": [
+				63,
+				64
+				]
+		},
+		{
+			"id": 39,
+			"answer": [
+	              "main",
+	              "sentence",
+	              "here",
+	              "is"
+	            ]
+		},
+		{
+			"id": 40,
+			"answer_gaps": [
+				"text 1",
+				"text 2",
+				"text 3"]
+		}
+		]
 }
 ```
 
