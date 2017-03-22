@@ -39,6 +39,7 @@ Response:
       "13": [
         {
           "quiz_id": 13,
+          "quiz_title": "Title",
           "score": 1
         }
       ]
