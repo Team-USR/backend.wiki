@@ -79,6 +79,20 @@ Sample response:
 
 You will get an array with many hashes that have two attributes `email` and `status` which can either be `added` or `invited_to_join` if the user doesn't have an account. They will automatically join the group once they create their account
 
+
+### Adding students to a group
+`POST` request to `https://project-run.herokuapp.com/groups/[group_id]/add_users` with the following parameters:
+
+```json
+{
+          "users": [
+            "email", "email", "email"
+          ]
+        }
+```
+
+You will get an array with many hashes that have two attributes `email` and `status` which can either be `added` or `invited_to_join` if the user doesn't have an account. They will automatically join the group once they create their account
+
 ### Search for a group by its name
 `POST` request to `https://project-run.herokuapp.com/groups/search` with the following parameters:
 
